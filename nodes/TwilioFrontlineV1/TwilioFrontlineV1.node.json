@@ -1,0 +1,20 @@
+{
+  "node": "N8nDevTwilioFrontlineV1",
+  "nodeVersion": "1.0",
+  "codexVersion": "1.0",
+  "categories": [
+    "Development"
+  ],
+  "resources": {
+    "primaryDocumentation": [
+      {
+        "url": "https://github.com/n8n-code/n8n-nodes-twilio-frontline-v1"
+      }
+    ],
+    "credentialDocumentation": [
+      {
+        "url": "https://github.com/n8n-code/n8n-nodes-twilio-frontline-v1?tab=readme-ov-file#credentials"
+      }
+    ]
+  }
+}
